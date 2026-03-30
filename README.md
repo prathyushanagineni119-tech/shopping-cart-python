@@ -17,3 +17,11 @@ This is a simple shopping cart project developed using Python. It allows users t
 
 ## Author
 Prathyusha
+## Sample Output
+
+Enter your choice: 1  
+Enter item: Apple  
+Item added  
+
+Enter your choice: 3  
+Cart: ['Apple']
